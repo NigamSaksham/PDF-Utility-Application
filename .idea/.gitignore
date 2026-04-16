@@ -1,0 +1,10 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# IntelliJ project metadata that varies per developer machine
+misc.xml
+compiler.xml
+jarRepositories.xml
+modules.xml
+libraries/
+*.iml
